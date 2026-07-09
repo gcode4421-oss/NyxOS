@@ -1,0 +1,37 @@
+# Build artifacts
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.iso
+*.img
+*.ko
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Toolchain
+toolchain/
+cross-compiler/
+
+# QEMU artifacts
+*.qcow2
+*.vmdk
+
+# Debug files
+*.gdb
+vgcore.*
+
+# Compile commands
+compile_commands.json
